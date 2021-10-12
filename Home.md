@@ -1,3 +1,3 @@
 Welcome to the zhaohao wiki!
 
-[ggg](chrome://settings/privacy)
+[chrome://settings/privacy](chrome://settings/privacy)
